@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="card">
+        <header class="hero">
+          <div>
+            <p class="eyebrow">Daily focus</p>
+            <h1>Keep your tasks close</h1>
+          </div>
+          <div class="pill" id="task-count">0 tasks</div>
+        </header>
+
+        <form id="task-form" class="task-form">
+          <input
+            id="task-input"
+            type="text"
+            placeholder="What needs to get done?"
+            autocomplete="off"
+            maxlength="120"
+            required
+          />
+          <button type="submit">Add task</button>
+        </form>
+
+        <ul id="task-list" class="task-list"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
